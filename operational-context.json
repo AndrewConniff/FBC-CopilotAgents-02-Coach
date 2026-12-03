@@ -1,0 +1,45 @@
+[
+  {
+    "evidenceId": "synthetic-stage2-bigfire-capacity-plan",
+    "venueId": "CW-BIGFIRE",
+    "jobCode": "W-101",
+    "currentBatch": "stage1-current-2026-11-29",
+    "description": "Synthetic Southridge Video scenario addition, not original source-case evidence: planned reduced opening hours. A staffing planner estimates 40-46 percent reductions in Waitperson labor hours and shift counts. These estimates are plausible explanations, not confirmed causality.",
+    "previousOperatingHours": 98,
+    "currentOperatingHours": 56,
+    "expectedLaborChangeMinimum": -46,
+    "expectedLaborChangeMaximum": -40,
+    "expectedShiftChangeMinimum": -46,
+    "expectedShiftChangeMaximum": -40
+  },
+  {
+    "evidenceId": "synthetic-stage2-three-broomsticks-calendar",
+    "venueId": "IOA-THREE-BROOMSTICKS",
+    "currentBatch": "stage1-current-2026-11-29",
+    "description": "Synthetic Southridge Video scenario addition, not original source-case evidence: the operating calendar increases opening hours while scheduled labor decreases. No validated staffing-impact estimate is available. Preserve the conflict for human review.",
+    "previousOperatingHours": 98,
+    "currentOperatingHours": 112,
+    "expectedLaborChangeMinimum": null,
+    "expectedLaborChangeMaximum": null
+  },
+  {
+    "evidenceId": "synthetic-stage2-burger-digs-event",
+    "venueId": "IOA-BURGER-DIGS",
+    "currentBatch": "stage1-current-2026-11-29",
+    "description": "Synthetic Southridge Video scenario addition, not original source-case evidence: a special event is listed, but its staffing impact is unknown. The event alone does not explain the scheduling reduction.",
+    "previousOperatingHours": 98,
+    "currentOperatingHours": 98,
+    "expectedLaborChangeMinimum": null,
+    "expectedLaborChangeMaximum": null
+  },
+  {
+    "evidenceId": "synthetic-stage3-three-broomsticks-conflict",
+    "venueId": "IOA-THREE-BROOMSTICKS",
+    "currentBatch": "stage3-current-2026-12-06",
+    "description": "Synthetic Southridge Video Stage 3 calendar: operating hours increase while the new extract reduces quick-service staffing quantities. No verified explanation resolves the conflict. Escalate for human review.",
+    "previousOperatingHours": 112,
+    "currentOperatingHours": 126,
+    "expectedLaborChangeMinimum": null,
+    "expectedLaborChangeMaximum": null
+  }
+]

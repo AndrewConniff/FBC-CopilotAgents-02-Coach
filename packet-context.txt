@@ -1,0 +1,10 @@
+Packet: context  |  Operational context (for manager approval)
+Range: Evidence items dated to the 29 November and 6 December batches
+Columns (operational-context.xlsx): EvidenceID, VenueID, JobCode, CurrentBatch, Description, PreviousOperatingHours, CurrentOperatingHours, ExpectedLaborChangeMin, ExpectedLaborChangeMax, ExpectedShiftChangeMin, ExpectedShiftChangeMax
+Rules: Upload to the Approved Evidence library as a draft; only the Review Manager approves it
+Rules: Each item names its venue and the batch it applies to (CurrentBatch)
+Rules: Descriptions are synthetic scenario additions, not confirmed causes
+Control totals (check in Excel before use - status bar Count and Sum):
+  operational-context.xlsx: 4 rows, 11 columns, Sum of PreviousOperatingHours 406, Sum of CurrentOperatingHours 392
+Store this packet only in your team's Lab files library (the single source of truth). If a total differs, re-copy the file; never edit values by hand.
+Released: Challenge 2. Goes to Approved Evidence, not Schedule Batches.

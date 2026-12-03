@@ -1,0 +1,12 @@
+Packet: stage3  |  Batch for the week of 6 December
+Range: 6–12 December 2026
+Columns (stage3-current.xlsx): ScheduleRecordID, OperatingWeekStart, OperatingWeekEnd, VenueID, VenueName, JobCode, JobDescription, ShiftID, ShiftStart, ShiftEnd, SegmentType, Quantity, ScheduledHours, SourceBatchID, SegmentStart, SegmentEnd
+Rules: Regular segments only; Break segments add neither hours nor shifts
+Rules: Hours = ScheduledHours × Quantity; shifts = Quantity once per distinct Regular ShiftID
+Rules: Times are in America/New_York (offset −05:00); the operating week runs Sunday to Saturday
+Rules: Synthetic data: Southridge Video is fictitious
+Rules: Check coverage against the venue/job reference before comparing
+Control totals (check in Excel before use - status bar Count and Sum):
+  stage3-current.xlsx: 500 rows, 16 columns, Sum of ScheduledHours 1751, Sum of Quantity 770
+Store this packet only in your team's Lab files library (the single source of truth). If a total differs, re-copy the file; never edit values by hand.
+Released: Challenge 3.
